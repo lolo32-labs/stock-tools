@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Logs and cache
+logs/
+*.log
+.cache/
+
+# Sensitive config (keep template)
+positions/local.yaml
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

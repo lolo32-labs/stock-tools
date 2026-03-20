@@ -1,0 +1,39 @@
+# Portfolio Configuration
+# Define your positions and alert settings here
+
+positions:
+  - symbol: NVDA
+    type: option
+    option_type: CALL
+    strike: 190
+    expiry: "2026-07-17"
+    contracts: 1
+    premium: 16.00  # per share
+    total_cost: 1600
+    breakeven: 206
+    notes: "Short-dated LEAPS, needs 17%+ rally"
+
+alerts:
+  - symbol: NVDA
+    levels: [170, 175, 185, 190, 206]
+    notify: slack
+    channel: "#stock-market"
+  
+schedule:
+  pre_market: "09:00"
+  midday: "12:00"
+  pre_close: "15:00"
+
+# Add more positions as needed:
+# - symbol: AAPL
+#   type: stock
+#   shares: 50
+#   avg_cost: 175.00
+#
+# - symbol: MSFT
+#   type: option
+#   option_type: PUT
+#   strike: 380
+#   expiry: "2026-06-20"
+#   contracts: 2
+#   premium: 8.50
